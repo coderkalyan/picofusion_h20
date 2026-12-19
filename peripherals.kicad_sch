@@ -1676,13 +1676,13 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 50.8) (xy 55.88 50.8)
+			(xy 58.42 57.15) (xy 55.88 57.15)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "2a61ea87-4bdc-4346-935e-eedb1307d816")
+		(uuid "69653e54-6af7-4b8b-9983-5185cf4a1456")
 	)
 	(wire
 		(pts
@@ -1736,13 +1736,13 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 50.8) (xy 48.26 50.8)
+			(xy 45.72 57.15) (xy 48.26 57.15)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "4fd921be-5129-49bf-9928-bc5f99a2631d")
+		(uuid "3397320d-7035-4f7f-b207-39c260c52177")
 	)
 	(wire
 		(pts
@@ -1986,13 +1986,13 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 53.34) (xy 58.42 50.8)
+			(xy 58.42 57.15) (xy 58.42 54.61)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c8b70231-f52c-454e-bb57-31a8f4bfe844")
+		(uuid "3ac9c0bc-1a4e-4085-870d-8f1a599ccfec")
 	)
 	(wire
 		(pts
@@ -2006,13 +2006,13 @@
 	)
 	(wire
 		(pts
-			(xy 35.56 50.8) (xy 38.1 50.8)
+			(xy 35.56 57.15) (xy 38.1 57.15)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e4030ca9-e33d-49e4-9106-a141d808b66a")
+		(uuid "1e7e58e7-1889-43de-956c-a9227762f968")
 	)
 	(wire
 		(pts
@@ -2065,9 +2065,9 @@
 		)
 		(uuid "0b426082-0b87-46e3-9413-92c79de61323")
 	)
-	(hierarchical_label "LED_ACT"
+	(hierarchical_label "LED"
 		(shape input)
-		(at 35.56 36.83 180)
+		(at 30.48 36.83 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2207,17 +2207,6 @@
 			(justify right)
 		)
 		(uuid "e8ba826d-959f-4112-b0b2-62a7ca06be0c")
-	)
-	(hierarchical_label "LED_B{slash}E"
-		(shape input)
-		(at 35.56 50.8 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "fb586de6-5979-41d7-b394-b80f012efdd2")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -2700,7 +2689,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 41.91 50.8 180)
+		(at 41.91 57.15 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2710,7 +2699,7 @@
 		(dnp no)
 		(uuid "27fd6496-8c50-418e-85bd-23891c34561f")
 		(property "Reference" "D23"
-			(at 41.91 44.704 0)
+			(at 41.91 51.054 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2720,7 +2709,7 @@
 			)
 		)
 		(property "Value" "RED"
-			(at 41.91 47.244 0)
+			(at 41.91 53.594 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2730,7 +2719,7 @@
 			)
 		)
 		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
-			(at 41.91 50.8 0)
+			(at 41.91 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2741,7 +2730,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 41.91 50.8 0)
+			(at 41.91 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2752,7 +2741,7 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
-			(at 41.91 50.8 0)
+			(at 41.91 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2763,7 +2752,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 41.91 50.8 0)
+			(at 41.91 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2774,7 +2763,7 @@
 			)
 		)
 		(property "Part" "APHHS1005SURCK"
-			(at 41.91 50.8 0)
+			(at 41.91 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2800,8 +2789,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 58.42 53.34 0)
+		(lib_id "power:+3V3")
+		(at 58.42 54.61 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2810,9 +2799,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "2df70d76-6e60-4b78-8d1e-a140817ce062")
+		(uuid "94940099-2848-458f-919c-459ccb58e3a1")
 		(property "Reference" "#PWR46"
-			(at 58.42 59.69 0)
+			(at 58.42 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2822,8 +2811,8 @@
 				)
 			)
 		)
-		(property "Value" "GND"
-			(at 58.42 58.42 0)
+		(property "Value" "+3V3"
+			(at 58.42 49.53 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2833,7 +2822,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 58.42 53.34 0)
+			(at 58.42 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2844,7 +2833,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 58.42 53.34 0)
+			(at 58.42 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2854,8 +2843,8 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 58.42 53.34 0)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 58.42 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2866,7 +2855,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "866de202-17e8-49ba-b299-29379e7ab520")
+			(uuid "d5fcef02-fba3-4b86-af48-9137b2c0aa26")
 		)
 		(instances
 			(project "picofusion"
@@ -3713,7 +3702,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 52.07 50.8 90)
+		(at 52.07 57.15 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3723,7 +3712,7 @@
 		(dnp no)
 		(uuid "9f1472b7-c1aa-496b-bdde-c0b87e0991cc")
 		(property "Reference" "R16"
-			(at 52.07 48.514 90)
+			(at 52.07 54.864 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3733,7 +3722,7 @@
 			)
 		)
 		(property "Value" "1K5"
-			(at 52.07 50.8 90)
+			(at 52.07 57.15 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3743,7 +3732,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
-			(at 52.07 52.578 90)
+			(at 52.07 58.928 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3754,7 +3743,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 52.07 50.8 0)
+			(at 52.07 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3765,7 +3754,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 52.07 50.8 0)
+			(at 52.07 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4794,5 +4783,31 @@
 				)
 			)
 		)
+	)
+	(wire
+		(pts
+			(xy 30.48 36.83) (xy 35.56 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "519b4e4f-bc29-46b4-8ee8-f7297c037689")
+	)
+	(wire
+		(pts
+			(xy 35.56 36.83) (xy 35.56 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b96ac276-61a4-4ba9-81bd-53d9a3e5ee55")
+	)
+	(junction
+		(at 35.56 36.83)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "11b2e125-c9cc-4870-a356-6eaf3575d557")
 	)
 )

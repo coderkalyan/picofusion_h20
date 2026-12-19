@@ -3991,16 +3991,6 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 77.47) (xy 92.71 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "04ce71d5-a6ca-4cb4-ac91-8ee706935e74")
-	)
-	(wire
-		(pts
 			(xy 113.03 44.45) (xy 113.03 57.15)
 		)
 		(stroke
@@ -4298,16 +4288,6 @@
 			(type default)
 		)
 		(uuid "24d32c5c-6cbd-4dbc-a975-001db10ff8c5")
-	)
-	(wire
-		(pts
-			(xy 204.47 88.9) (xy 224.79 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "24f2d35a-2e8d-40f9-8ac3-b64b68a8a382")
 	)
 	(wire
 		(pts
@@ -6559,7 +6539,7 @@
 		)
 		(uuid "fe5b10e6-f979-4c5b-a5f3-9d13c018cbe2")
 	)
-	(label "SPI2_nCS_ICM45686"
+	(label "LED"
 		(at 67.31 120.65 0)
 		(effects
 			(font
@@ -6619,7 +6599,7 @@
 		)
 		(uuid "1b2f5b64-ef28-42f8-8f76-b7cdbe84552b")
 	)
-	(label "LED_ACT"
+	(label "CAN_TERM"
 		(at 67.31 97.79 0)
 		(effects
 			(font
@@ -6648,16 +6628,6 @@
 			(justify left bottom)
 		)
 		(uuid "26b53a09-f035-4acc-9650-ecbbd0b59d80")
-	)
-	(label "LED_B{slash}E"
-		(at 204.47 88.9 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "26fade32-7119-49f7-97be-1a702521cb39")
 	)
 	(label "CAN_N"
 		(at 204.47 80.01 0)
@@ -6709,7 +6679,7 @@
 		)
 		(uuid "36b29ea8-7115-4d65-bccd-b090755e636c")
 	)
-	(label "LED_ACT"
+	(label "LED"
 		(at 204.47 86.36 0)
 		(effects
 			(font
@@ -6899,7 +6869,7 @@
 		)
 		(uuid "6e4b8b8d-3182-424f-a7ad-bb975b419df2")
 	)
-	(label "CAN_TERM"
+	(label "SPI2_nCS_ICM45686"
 		(at 67.31 87.63 0)
 		(effects
 			(font
@@ -6999,7 +6969,7 @@
 		)
 		(uuid "8c6297ba-6b34-4781-b679-5de4bc16ea68")
 	)
-	(label "DRDY_ICM45686"
+	(label "IMU_HEATER"
 		(at 153.67 67.31 180)
 		(effects
 			(font
@@ -7109,7 +7079,7 @@
 		)
 		(uuid "a5708a3e-6f09-4d16-a05b-8994447b183d")
 	)
-	(label "IMU_HEATER"
+	(label "DRDY_ICM45686"
 		(at 67.31 85.09 0)
 		(effects
 			(font
@@ -7298,16 +7268,6 @@
 			(justify right bottom)
 		)
 		(uuid "bb67c7c1-55a6-434c-9dce-292c7740eda8")
-	)
-	(label "LED_B{slash}E"
-		(at 67.31 77.47 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "c3e4acce-762c-4e7a-9ad5-30e9834bc31f")
 	)
 	(label "SPI2_SCK_ICM45686"
 		(at 67.31 123.19 0)
@@ -14624,19 +14584,9 @@
 				(justify left)
 			)
 		)
-		(pin "LED_ACT" input
+		(pin "LED" input
 			(at 224.79 86.36 180)
 			(uuid "bb1e6fc0-bd3f-4ded-a47e-d238c07ca30b")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "LED_B{slash}E" input
-			(at 224.79 88.9 180)
-			(uuid "265f5c46-6c6d-4f6b-96dd-42adf0140bb8")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14668,4 +14618,8 @@
 		)
 	)
 	(embedded_fonts no)
+	(no_connect
+		(at 92.71 77.47)
+		(uuid "bd1fc88f-1bff-489a-afd7-9d8d78972779")
+	)
 )
