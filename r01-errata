@@ -1,0 +1,12 @@
+x * left side pinout: 5V and 3V3 silkscreen switched
+x * RST test point is connected to BOOT0
+x * fsync
+* safety led + btn?
+* more LEDs?
+x * FRAM (ignored)
+* BMM150
+* eeprom?
+* more debug/traceability?
+* testpoints
+* hardware version
+* font warning in kicad
